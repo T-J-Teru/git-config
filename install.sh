@@ -38,6 +38,11 @@ PACKAGES=(
   # git itself.
   git
 
+  # The 'git send-email' subcommand: Fedora ships this as a separate
+  # subpackage, so a plain 'git' install does not include it.  send-email
+  # delivers through msmtp (see below).
+  git-email
+
   # Full standard Perl. Fedora splits the Perl stdlib into many RPMs -- including
   # Getopt::Long, Pod::Usage, File::Temp, File::Copy, POSIX, PathTools and
   # Scalar::List::Utils, all used by the Perl scripts -- that are only guaranteed by
