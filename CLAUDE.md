@@ -2,17 +2,6 @@
 
 Git configuration, aliases, and custom subcommands for a Fedora workstation. Licensed GPLv3.
 
-## Repo layout
-
-```
-install.sh          # idempotent installer: packages + symlinks + git-who
-bin/                # git subcommands (git-foo -> `git foo`), symlinked to ~/bin
-dotfiles/
-  gitconfig         # -> ~/.gitconfig (global git config)
-  git/attributes    # -> ~/.config/git/attributes (merge/diff drivers)
-  git/gitk          # -> ~/.config/git/gitk (gitk UI preferences)
-```
-
 ## Conventions
 
 - **install.sh** resolves its own directory (`REPO=...`) so it works from any cwd. Uses `set -euo pipefail`. Supports `--links` to skip dnf/sudo steps.
